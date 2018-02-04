@@ -15,6 +15,7 @@ Sacado del Excel de ejemplo que me pasaste, de la pestaña digital.
 * TRACK LENGHT
 * RELEASE CATALOGUE NUMBER
 * LABEL (lo saco del track, es un poco turbio porque está en unos detalles territoriales, lo saco del primer territorio que me sale en el track)
+* GENRE (lo saco del track como el label. Puede haber varios, los junto con comas)
 
 # Columnas que me faltan
 
@@ -24,7 +25,6 @@ Sacado del Excel de ejemplo que me pasaste, de la pestaña digital.
 * PRODUCTION YEAR
 * PRODUCTION OWNER
 * COPYRIGHT OWNER
-* GENRE
 * TRACK TYPE
 * LYRICS LANGUAGE
 * TITLE LANGUAGE
