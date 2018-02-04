@@ -14,13 +14,13 @@ Sacado del Excel de ejemplo que me pasaste, de la pestaña digital.
 * GRID
 * TRACK LENGHT
 * RELEASE CATALOGUE NUMBER
+* LABEL (lo saco del track, es un poco turbio porque está en unos detalles territoriales, lo saco del primer territorio que me sale en el track)
 
 # Columnas que me faltan
 
 * TRACK NUMBER: no lo veo por ningún lado... por el orden en el XML?
 * VOLUME: tampoco lo veo
 * REMIXER: el XML de ejemplo que me has pasado no tiene... no sé si tienes alguno con remixer para que vea qué rol DDEX le ponen
-* LABEL
 * PRODUCTION YEAR
 * PRODUCTION OWNER
 * COPYRIGHT OWNER
