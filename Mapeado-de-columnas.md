@@ -11,7 +11,6 @@ Sacado del Excel de ejemplo que me pasaste, de la pestaña digital.
 * COMPOSER: idem
 * ISRC CODE
 * EAN
-* GRID: No es necesario
 * TRACK LENGHT
 * RELEASE CATALOGUE NUMBER
 * LABEL (lo saco del track, es un poco turbio porque está en unos detalles territoriales, lo saco del primer territorio que me sale en el track). 
