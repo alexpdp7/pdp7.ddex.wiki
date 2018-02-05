@@ -16,10 +16,10 @@ Sacado del Excel de ejemplo que me pasaste, de la pestaña digital.
 * LABEL (lo saco del track, es un poco turbio porque está en unos detalles territoriales, lo saco del primer territorio que me sale en el track). 
 <LabelName>Blanco y Negro Music</LabelName>
 * GENRE (lo saco del track como el label. Puede haber varios, los junto con comas)
+* TRACK NUMBER: según el orden del XML
 
 # Columnas que me faltan
 
-* TRACK NUMBER: no lo veo por ningún lado... por el orden en el XML? Si
 * VOLUME: tampoco lo veo; No te preocupes, el valor siempre será 1
 * REMIXER: el XML de ejemplo que me has pasado no tiene... no sé si tienes alguno con remixer para que vea qué rol DDEX le ponen. Te mando uno por email; Recuerdo que se podían adjuntar archivos pero no recuerdo como.
 * PRODUCTION YEAR. El production year lo marca el ISRC. Son las posiciones 6 y 7 del código ISRC. Lo ideal sería aislar estos dos número y añadir un 19 ó un 20. Lo ideal sería: Si las posiciones 67 son inferiores a 30, entonces 20, sino 19. 
