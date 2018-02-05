@@ -19,6 +19,7 @@ Sacado del Excel de ejemplo que me pasaste, de la pestaña digital.
 * TRACK NUMBER: según el orden del XML
 * PRODUCTION YEAR. El production year lo marca el ISRC. Son las posiciones 6 y 7 del código ISRC. Lo ideal sería aislar estos dos número y añadir un 19 ó un 20. Lo ideal sería: Si las posiciones 67 son inferiores a 30, entonces 20, sino 19. 
 Por ejemplo: NLF711709442= 2017
+* PARENTAL ADVISORY: He cogido que si es 'NotExplicit' ponga "No", y para todo lo demás "Yes" (porque hay más tipos)
 
 # Columnas que me faltan
 
@@ -37,7 +38,6 @@ Siempre es: Siempre es: buscar 'license'; Si aparece, es lo que queda a la derec
 * LYRICS LANGUAGE:
 <LanguageOfPerformance>en</LanguageOfPerformance> 
 * TITLE LANGUAGE
-* PARENTAL ADVISORY: <ParentalWarningType>NotExplicit</ParentalWarningType> En el metadata aparece como Y/N. Supongo que en los DDEX aparecerá como 'NotExplicit' y 'Explicit'. Debería ser No y Yes respectivamente.
 * TERRITORIES TO DELIVER
 Este es el Territory Code.Se debe aplicar a todos los tracks del release.
 
