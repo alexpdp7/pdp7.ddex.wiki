@@ -109,13 +109,17 @@ Este es el Territory Code.Se debe aplicar a todos los tracks del release.
 <PreviewDetails>
 <StartPoint>0.000</StartPoint>
 <Duration>PT30S</Duration>
+
 * UPC CODE: hace falta con el EAN? Se duplica el EAN y el UPC
 * TRACK CATALOGUE NUMBER: 
 <CatalogNumber Namespace="Blanco y Negro Music">MX 3451RRDJ</CatalogNumber>
+
 * P LINE
 <PLineText>
 Armin Audio B.V. under exclusive license to Armada Music B.V
 </PLineText>
 </PLine>
+
 * ARTIST DISPLAY: No aparece en el DDEX
+
 * BUNDLE: No aparece en el DDEX
