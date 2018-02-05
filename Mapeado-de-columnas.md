@@ -24,102 +24,17 @@ Por ejemplo: NLF711709442= 2017
 
 # Columnas que me faltan
 
-* VOLUME: tampoco lo veo; No te preocupes, el valor siempre será 1
-* REMIXER: el XML de ejemplo que me has pasado no tiene... no sé si tienes alguno con remixer para que vea qué rol DDEX le ponen. Te mando uno por email; Recuerdo que se podían adjuntar archivos pero no recuerdo como.
-* PRODUCTION OWNER
-<PLineText>
-Armin Audio B.V. under exclusive license to Armada Music B.V
-* COPYRIGHT OWNER
-<PLineText>
-Armin Audio B.V. under exclusive license to Armada Music B.V
+Ver https://github.com/alexpdp7/pdp7.ddex/projects/1
 
-Siempre es: Siempre es: buscar 'license'; Si aparece, es lo que queda a la derecha de 'license to'; Si no, el valor que aparece (Blanco y Negro Music, Blanco y Negro Latino, Blanco y Negro Pop...)
-
-* TRACK TYPE: Obviarlo
-* LYRICS LANGUAGE:
-<LanguageOfPerformance>en</LanguageOfPerformance> 
 * TITLE LANGUAGE
-* TERRITORIES TO DELIVER
-Este es el Territory Code.Se debe aplicar a todos los tracks del release.
-
-<ReleaseDeal>
-<DealReleaseReference>R0</DealReleaseReference>
-<Deal>
-<DealTerms>
-<CommercialModelType>PayAsYouGoModel</CommercialModelType>
-<Usage>
-<UseType>PermanentDownload</UseType>
-</Usage>
-<TerritoryCode>AD</TerritoryCode>
-<TerritoryCode>BR</TerritoryCode>
-<TerritoryCode>BZ</TerritoryCode>
-<TerritoryCode>CR</TerritoryCode>
-<TerritoryCode>ES</TerritoryCode>
-<TerritoryCode>GT</TerritoryCode>
-<TerritoryCode>HN</TerritoryCode>
-<TerritoryCode>MX</TerritoryCode>
-<TerritoryCode>NI</TerritoryCode>
-<TerritoryCode>PA</TerritoryCode>
-<TerritoryCode>SV</TerritoryCode>
-
-
 * RELEASE PRICE: NO aparece en el DDEX
 * TRACK PRICE: NO aparece en el DDEX
-* PUBLISHER
-<PartyName>
-<FullName>BNO Music Publishing</FullName>
-</PartyName>
-<IndirectResourceContributorRole>MusicPublisher</IndirectResourceContributorRole>
-</IndirectResourceContributor>
-<IndirectResourceContributor>
-<PartyName>
-<FullName>BMG Platinum Songs/Soundish</FullName>
-</PartyName>
-<IndirectResourceContributorRole>MusicPublisher</IndirectResourceContributorRole>
-</IndirectResourceContributor>
-<IndirectResourceContributor>
-<PartyName>
-<FullName>Cumbee Publishing</FullName>
-</PartyName>
-<IndirectResourceContributorRole>MusicPublisher</IndirectResourceContributorRole>
-</IndirectResourceContributor>
-<IndirectResourceContributor>
-<PartyName>
-<FullName>Kid Kite Publishing</FullName>
-</PartyName>
-<IndirectResourceContributorRole>MusicPublisher</IndirectResourceContributorRole>
-</IndirectResourceContributor>
-<IndirectResourceContributor>
-<PartyName>
-<FullName>Gadfly Songs</FullName>
-</PartyName>
-<IndirectResourceContributorRole>MusicPublisher</IndirectResourceContributorRole>
-</IndirectResourceContributor>
-<IndirectResourceContributor>
-<PartyName>
-<FullName>Nimra Music</FullName>
-</PartyName>
-
-* DIGITAL RELEASE DATE
-<OriginalReleaseDate>2017-09-08</OriginalReleaseDate>
-<OriginalDigitalReleaseDate>2017-09-08</OriginalDigitalReleaseDate>
-* PHYSICAL RELEASE DATE
-<OriginalReleaseDate>2017-09-08</OriginalReleaseDate>
-<OriginalDigitalReleaseDate>2017-09-08</OriginalDigitalReleaseDate>
 * SAMPLE START INDEX: 
+```
 <PreviewDetails>
 <StartPoint>0.000</StartPoint>
 <Duration>PT30S</Duration>
-
-* TRACK CATALOGUE NUMBER: 
-<CatalogNumber Namespace="Blanco y Negro Music">MX 3451RRDJ</CatalogNumber>
-
-* P LINE
-<PLineText>
-Armin Audio B.V. under exclusive license to Armada Music B.V
-</PLineText>
-</PLine>
-
+```
 * ARTIST DISPLAY: No aparece en el DDEX
 
 * BUNDLE: No aparece en el DDEX
