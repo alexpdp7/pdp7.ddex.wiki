@@ -20,6 +20,7 @@ Sacado del Excel de ejemplo que me pasaste, de la pestaña digital.
 * PRODUCTION YEAR. El production year lo marca el ISRC. Son las posiciones 6 y 7 del código ISRC. Lo ideal sería aislar estos dos número y añadir un 19 ó un 20. Lo ideal sería: Si las posiciones 67 son inferiores a 30, entonces 20, sino 19. 
 Por ejemplo: NLF711709442= 2017
 * PARENTAL ADVISORY: He cogido que si es 'NotExplicit' ponga "No", y para todo lo demás "Yes" (porque hay más tipos)
+* UPC CODE: hace falta con el EAN? Se duplica el EAN y el UPC
 
 # Columnas que me faltan
 
@@ -110,7 +111,6 @@ Este es el Territory Code.Se debe aplicar a todos los tracks del release.
 <StartPoint>0.000</StartPoint>
 <Duration>PT30S</Duration>
 
-* UPC CODE: hace falta con el EAN? Se duplica el EAN y el UPC
 * TRACK CATALOGUE NUMBER: 
 <CatalogNumber Namespace="Blanco y Negro Music">MX 3451RRDJ</CatalogNumber>
 
